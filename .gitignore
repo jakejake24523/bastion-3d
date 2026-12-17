@@ -1,0 +1,22 @@
+# The playable Windows build is shared as a .zip on GitHub Releases, not in the repo.
+BastionGame/
+*.exe
+*.zip
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# Unity folders that Unity regenerates (in case the project is opened here).
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+.vs/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store

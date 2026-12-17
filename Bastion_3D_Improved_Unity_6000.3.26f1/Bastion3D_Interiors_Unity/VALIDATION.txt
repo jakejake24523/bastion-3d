@@ -1,0 +1,18 @@
+PASS syntax and Vector3 arity: MBSetup.cs
+PASS syntax and Vector3 arity: MBPipelineSetup.cs
+PASS syntax and Vector3 arity: MBInteriorSetup.cs
+PASS syntax and Vector3 arity: MBWindowsBuild.cs
+PASS syntax and Vector3 arity: MBPipelineCamera.cs
+PASS syntax and Vector3 arity: MBInput.cs
+PASS syntax and Vector3 arity: MBVisual.cs
+PASS syntax and Vector3 arity: MBRules.cs
+PASS syntax and Vector3 arity: MBRendering.cs
+PASS syntax and Vector3 arity: MBGameInteriors.cs
+PASS syntax and Vector3 arity: MBInteriorController.cs
+PASS syntax and Vector3 arity: MBGame.cs
+PASS syntax and Vector3 arity: MBBuildings.cs
+PASS interpreted MBRules source: exact five mode limits; HP increases through 2,001 stages in every mode; no Endless completion at stage 1,000,000
+PASS source-defined spawn budget: at most 51 total enemies per late-stage wave; runtime live cap 28
+PASS 3D mesh construction, six monster families, aim-plane projection and Endless bunker-loss branch are present
+PASS terrain texture and five audio effects
+NOT RUN: C# compilation against Unity assemblies, Play mode, model rendering/animation, runtime combat, performance and standalone build. Unity is unavailable.

@@ -1,0 +1,8 @@
+PASS interior 0: 5 source-derived furniture/NPC obstacles; 3443 reachable grid cells; spawn, NPC trigger, exit and both sides reachable
+PASS interior 1: 8 source-derived furniture/NPC obstacles; 3339 reachable grid cells; spawn, NPC trigger, exit and both sides reachable
+PASS interior 2: 6 source-derived furniture/NPC obstacles; 3248 reachable grid cells; spawn, NPC trigger, exit and both sides reachable
+PASS interior 3: 9 source-derived furniture/NPC obstacles; 3193 reachable grid cells; spawn, NPC trigger, exit and both sides reachable
+PASS interior 4: 6 source-derived furniture/NPC obstacles; 3278 reachable grid cells; spawn, NPC trigger, exit and both sides reachable
+PASS five scene assets: correct controller GUID and unique room IDs 0-4
+NOT RUN: Unity compilation, scene loading, visual QA, Play mode and Windows executable build.
+PASS all five exterior entrances reachable from spawn using 50 source-derived outdoor obstacles
